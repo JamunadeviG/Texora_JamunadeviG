@@ -4,6 +4,7 @@ app_publisher = "JamunadeviG"
 app_description = "Texora is a women\'s ethnic wear company"
 app_email = "jamunadevig.2006@gmail.com"
 app_license = "mit"
+app_include_js = "/assets/texora/js/reorder_recommendation.js"
 
 # Apps
 # ------------------
